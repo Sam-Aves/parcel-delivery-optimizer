@@ -1,0 +1,13 @@
+# Compiled binaries
+*.o
+*.out
+*.exe
+optimizer
+
+# Runtime data files
+parcels.txt
+staff.txt
+
+# IDE files
+.vscode/
+.idea/
